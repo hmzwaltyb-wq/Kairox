@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Kairox",
+    "slug": "kairox",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.kairox.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#090b10"
+      }
+    }
+  }
+}
